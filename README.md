@@ -1,4 +1,5 @@
 #Layoffs Data Cleaning Project
+
 Project Overview
 This project demonstrates a practical data-cleaning workflow using Python and Pandas. The goal is to inspect a real-world layoffs dataset, identify data-quality issues, apply cleaning operations, validate the resulting data, and export a cleaned CSV file.
 
